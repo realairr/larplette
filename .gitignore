@@ -1,0 +1,42 @@
+/target/
+/shader-replace/
+/bindings.ini
+/dist/
+*.log
+*.part
+*.zip
+*.exe
+*.pdb
+*.dmp
+*.mdmp
+*.rpf
+*.xvd
+*.xs
+
+# User-local settings, logs and game-derived data.
+/larplette.json
+/.cache/
+/cache/
+/data/
+/dumps/
+/game/
+/logs/
+/saves/
+/storage/
+
+# Private captures and shader caches.
+*.vkr
+*.vkt
+*.vkt.*.partial
+/replay-output/
+/pipelines/
+/shaders-cache/
+/warm-manifest-v1.bin
+/warm-manifest-v2-*.bin
+/blobs/
+/blobs-*/
+
+# Proprietary runtimes: add them locally, do not commit (see RUNTIMES.md).
+/D3D12/*.dll
+/dlss/*.dll
+/streamline/*.dll

@@ -1,0 +1,14 @@
+vendor/** -text
+D3D12/** -text
+dlss/** -text
+streamline/** -text
+fsr/** -text
+*.dll -text
+
+# GitHub language statistics: skip code copied from VODKA and third parties.
+# Only our own code (apps/larplette) is counted. Licences and history stay as they are.
+vendor/** linguist-vendored
+third-party/** linguist-vendored
+crates/** linguist-vendored
+apps/larp/** linguist-vendored
+shaders/** linguist-vendored

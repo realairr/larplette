@@ -1,0 +1,22 @@
+{
+  "game_path": "",
+  "console": "series-s",
+  "resolution": "1920x1080",
+  "frame_rate": "60",
+  "upscaler": "dlss",
+  "upscaler_mode": "quality",
+  "frame_generation": "3x",
+  "frame_generator": "dlss",
+  "reflex": "on",
+  "perf_overlay": "graph",
+  "panel_position": "top-left",
+  "panel_scale": "75",
+  "menu_scale": "75",
+  "overlay_opacity": "60",
+  "hide_pipeline_banner": false,
+  "mods_enabled": false,
+  "draw_scale": "80%",
+  "crowd_density": "75%",
+  "traffic_density": "75%",
+  "texture_detail": "full"
+}
